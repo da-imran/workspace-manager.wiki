@@ -1,4 +1,4 @@
-# 🗂️ Workspace Manager
+# 🗂️ Docker
 ---
 
 ## 🧰 Initial setup
