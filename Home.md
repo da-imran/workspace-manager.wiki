@@ -6,13 +6,13 @@ Welcome to the **Workspace Manager Wiki**. This is a Laravel-based task manageme
 
 ## 📖 Table of Contents
 
-* [Introduction](./Introduction.md)
-* [Features](./Features.md)
-* [Tech Stack](./Tech-Stack.md)
-* [Getting Started](./Getting-Started.md)
-* [Usage Guide](./Usage-Guide.md)
-* [Assessment Checklist](./Assessment-Checklist.md)
-* [License](./License.md)
+* [Introduction]
+* [Features]
+* [Tech Stack]
+* [Getting Started]
+* [Usage Guide]
+* [Assessment Checklist]
+* [License]
 
 ---
 
