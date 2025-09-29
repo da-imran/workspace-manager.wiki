@@ -1,4 +1,4 @@
-# 🗂️ Workspace Manager – Wiki
+# 🗂️ Workspace Manager
 
 Welcome to the **Workspace Manager Wiki**. This is a Laravel-based task management app designed as a technical assessment. Here you’ll find documentation on setup, usage, features, and contribution guidelines.
 
