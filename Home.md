@@ -6,50 +6,49 @@ Welcome to the **Workspace Manager Wiki**. This is a Laravel-based task manageme
 
 ## 📖 Table of Contents
 
-* [Introduction]
-* [Features]
-* [Tech Stack]
-* [Getting Started]
-* [Usage Guide]
-* [Assessment Checklist]
-* [License]
+* Introduction
+* Features
+* Tech Stack
+* Getting Started
+* Usage Guide
+* Assessment Checklist
+* License
 
 ---
 
 ## 📘 Page Details
 
-### 1. Introduction (`Introduction.md`)
+### 1. Introduction
+**Workspace Manager** is a simple Laravel-based task management system. It allows users to create personal workspaces, manage tasks with deadlines, and keep track of time in a human-readable way.
 
-```markdown
-# Introduction
-
-**Workspace Manager** is a simple Laravel-based task management system.  
-It allows users to create personal workspaces, manage tasks with deadlines, and keep track of time in a human-readable way.
-
-This project was built as a **technical assessment**, but follows real-world standards for Laravel applications.
+This project was built as a **technical assessment**, but I try to follow the real-world standards for Laravel applications.
 
 ---
 
 ## About Laravel
-Laravel is a modern PHP framework that simplifies:
-- Routing
-- Dependency injection
-- Session and cache backends
-- Database ORM (Eloquent)
-- Schema migrations
-- Background job processing
-- Real-time broadcasting
+<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+<p align="center">
+<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
+<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
+<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
+<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
+</p>
 
-[Learn more about Laravel →](https://laravel.com/docs)
-```
+Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+
+- [Simple, fast routing engine](https://laravel.com/docs/routing).
+- [Powerful dependency injection container](https://laravel.com/docs/container).
+- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
+- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
+- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
+- [Robust background job processing](https://laravel.com/docs/queues).
+- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+
+Laravel is accessible, powerful, and provides tools required for large, robust applications.
 
 ---
 
-### 2. Features (`Features.md`)
-
-```markdown
-# Features
-
+### 2. Features
 - 🧑 **User Authentication**: Register/login with username, email, and password.
 - 🗃️ **Workspaces**: Create and manage multiple workspaces.
 - ✅ **Tasks**: Add tasks under workspaces with deadlines.
@@ -59,30 +58,21 @@ Laravel is a modern PHP framework that simplifies:
   - Completed: ✅ Completed 5 hours ago
   - Overdue: ⚠️ Overdue (due 3 hours ago)
 - 🔒 **Access Control**: Each user can only access their own data.
-```
 
 ---
 
-### 3. Tech Stack (`Tech-Stack.md`)
-
-```markdown
+### 3. Tech Stack
 # Tech Stack
 
 - **Backend**: Laravel 12.21.0
 - **Database**: PostgreSQL
-- **Frontend**: Blade templates + TailwindCSS
+- **Frontend**: Blade templates + Tailwind CSS
 - **Authentication**: Laravel Breeze
 - **Timezone**: All timestamps use `Asia/Kuala_Lumpur`
 
 ---
-```
 
----
-
-### 4. Getting Started (`Getting-Started.md`)
-
-````markdown
-# Getting Started
+### 4. Getting Started 
 
 ## Prerequisites
 - PHP 8.3+
@@ -93,21 +83,21 @@ Laravel is a modern PHP framework that simplifies:
 ## Installation
 
 1. Clone the repo
-   ```bash
+   ```
    git clone https://github.com/yourusername/workspace-manager.git
    cd workspace-manager
-````
+   ```
 
 2. Install dependencies
 
-   ```bash
+   ```
    composer install
    npm install && npm run build
    ```
 
 3. Configure environment
 
-   ```bash
+   ```
    cp .env.example .env
    php artisan key:generate
    ```
@@ -128,17 +118,11 @@ Laravel is a modern PHP framework that simplifies:
    ```bash
    php artisan serve
    ```
-
    App runs at: [http://127.0.0.1:8000/](http://127.0.0.1:8000)
-
-````
 
 ---
 
-### 5. Usage Guide (`Usage-Guide.md`)
-```markdown
-# Usage Guide
-
+### 5. Usage Guide
 1. Register with username, email, and password
 2. Create a workspace
 3. Add tasks under the workspace
@@ -149,39 +133,21 @@ Laravel is a modern PHP framework that simplifies:
    - Time since completion (done)
    - Overdue notices
 7. Only your tasks and workspaces are visible to you
-````
 
 ---
 
-### 6. Assessment Checklist (`Assessment-Checklist.md`)
-
-```markdown
-# Assessment Requirements
-
+### 6. Assessment Checklist
 ✅ Register/login with username, email, password  
 ✅ Create workspace  
 ✅ Add task with deadline  
 ✅ Mark task complete/incomplete  
 ✅ Human-readable time status  
 ✅ Authorization: users can only access their own data
-```
 
 ---
 
-### 7. License (`License.md`)
-
-```markdown
-# License
-
-This project is licensed under the [MIT License](https://opensource.org/licenses/MIT).
-
+### 7. License
+This project is licensed under the [MIT License](https://opensource.org/licenses/MIT). <br>
 The Laravel framework is open-source software maintained by [Laravel contributors](https://github.com/laravel/framework).
-```
 
 ---
-
-## ✅ Next Steps
-
-* Copy these pages into your GitHub Wiki
-* Link them via the sidebar (`_Sidebar.md`) for quick navigation
-* Add screenshots or GIFs in **Usage Guide** to make it more user-friendly
